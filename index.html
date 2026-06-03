@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Learnly — منصة تعليمية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">
+    <span class="logo-dot"></span>
+    Learnly
+  </a>
+  <ul class="nav-links">
+    <li><a href="#features"><span class="ar">المميزات</span><span class="en">Features</span></a></li>
+    <li><a href="#how"><span class="ar">كيف يعمل</span><span class="en">How It Works</span></a></li>
+    <li><a href="#pricing"><span class="ar">الأسعار</span><span class="en">Pricing</span></a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="lang-btn" onclick="toggleLang()">EN / ع</button>
+    <a href="#cta" class="btn-nav">
+      <span class="ar">ابدأ مجاناً</span>
+      <span class="en">Get Started</span>
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      <span class="ar">المنصة الأولى للتعلم الذكي في المنطقة</span>
+      <span class="en">The #1 Smart Learning Platform</span>
+    </div>
+    <h1>
+      <span class="ar">تعلّم بطريقة<br><em>ذكية،</em> احترف<br>بسرعة.</span>
+      <span class="en">Learn Smarter,<br><em>Achieve</em><br>Faster.</span>
+    </h1>
+    <p class="hero-sub">
+      <span class="ar">منصة تعليمية تفاعلية تجمع بين الدروس المرئية، والتقييمات الذكية، والمتابعة الشخصية — لتحقيق أهدافك التعليمية.</span>
+      <span class="en">An interactive learning platform combining video lessons, smart quizzes, and personalized tracking — all in one place.</span>
+    </p>
+    <div class="hero-actions">
+      <a href="#cta" class="btn-primary">
+        <span class="ar">ابدأ مجاناً →</span>
+        <span class="en">Start for Free →</span>
+      </a>
+      <a href="#how" class="btn-secondary">
+        <span class="ar">▶ كيف يعمل</span>
+        <span class="en">▶ See How It Works</span>
+      </a>
+    </div>
+    <div class="hero-social-proof">
+      <div class="avatars">
+        <span>أ</span><span>م</span><span>س</span><span>ي</span><span>ر</span>
+      </div>
+      <div>
+        <div class="stars">★★★★★</div>
+        <span class="ar">+12,000 طالب يثقون بـ Learnly</span>
+        <span class="en">12,000+ students trust Learnly</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="float-card float-card-1">
+      <span class="fc-icon">🏆</span>
+      <div><div class="fc-num">98%</div><div class="fc-sub ar">معدل الرضا</div><div class="fc-sub en">Satisfaction</div></div>
+    </div>
+    <div class="phone-mockup">
+      <div class="phone-top">
+        <span style="font-family:var(--serif);font-size:1rem">Learnly</span>
+        <span style="font-size:.75rem;color:var(--ink3)"><span class="ar">مرحباً، أحمد 👋</span><span class="en">Hi, Ahmed 👋</span></span>
+      </div>
+      <div style="background:var(--bg);border-radius:12px;padding:1.2rem;margin-bottom:1rem;text-align:center">
+        <div style="font-size:.75rem;color:var(--ink3);margin-bottom:.6rem"><span class="ar">تقدّمك الأسبوعي</span><span class="en">Weekly Progress</span></div>
+        <div class="pct-ring">
+          <svg viewBox="0 0 60 60" width="72" height="72">
+            <circle class="pct-bg" cx="30" cy="30" r="28"/>
+            <circle class="pct-fill" cx="30" cy="30" r="28"/>
+          </svg>
+          <div class="pct-label">75%</div>
+        </div>
+      </div>
+      <div style="font-size:.78rem;font-weight:600;margin-bottom:.6rem"><span class="ar">دوراتي</span><span class="en">My Courses</span></div>
+      <div class="course-list">
+        <div class="course-item">
+          <div class="course-icon" style="background:#eff4ff">📐</div>
+          <div style="flex:1">
+            <h4><span class="ar">تصميم الجرافيك</span><span class="en">Graphic Design</span></h4>
+            <p><span class="ar">١٢ من ١٦ درساً</span><span class="en">12 of 16 lessons</span></p>
+            <div class="progress-bar"><div class="progress-fill" style="width:75%"></div></div>
+          </div>
+        </div>
+        <div class="course-item">
+          <div class="course-icon" style="background:#fefce8">💻</div>
+          <div style="flex:1">
+            <h4><span class="ar">برمجة Python</span><span class="en">Python Programming</span></h4>
+            <p><span class="ar">٥ من ٢٠ درساً</span><span class="en">5 of 20 lessons</span></p>
+            <div class="progress-bar"><div class="progress-fill" style="width:25%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="float-card float-card-2">
+      <span class="fc-icon">🎓</span>
+      <div><div class="fc-num">+240</div><div class="fc-sub ar">دورة متاحة</div><div class="fc-sub en">Courses</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGOS -->
+<div class="logos-strip">
+  <span class="lbl ar">موثوق من</span>
+  <span class="lbl en">Trusted by</span>
+  <span>Microsoft</span>
+  <span>Google</span>
+  <span>Coursera</span>
+  <span>Amazon</span>
+  <span>IBM</span>
+  <span>Meta</span>
+</div>
+
+<!-- FEATURES -->
+<section id="features" class="reveal">
+  <div class="section-label"><span class="ar">لماذا Learnly</span><span class="en">Why Learnly</span></div>
+  <h2>
+    <span class="ar">كل ما تحتاجه<br><em>في مكان واحد</em></span>
+    <span class="en">Everything You Need<br><em>in One Place</em></span>
+  </h2>
+  <div class="features-grid">
+    <div class="feat-card">
+      <div class="feat-icon">🎥</div>
+      <h3><span class="ar">دروس فيديو تفاعلية</span><span class="en">Interactive Video Lessons</span></h3>
+      <p><span class="ar">محتوى مرئي عالي الجودة مع إمكانية التعليق والمذكرات المدمجة في كل درس.</span><span class="en">High-quality video content with built-in note-taking and interactive timestamps.</span></p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🧠</div>
+      <h3><span class="ar">تقييمات ذكية بالذكاء الاصطناعي</span><span class="en">AI-Powered Quizzes</span></h3>
+      <p><span class="ar">أسئلة تتكيف مع مستواك وتحدد نقاط ضعفك لتعزيز التعلم الفعّال.</span><span class="en">Adaptive questions that identify your weak points and personalize your learning journey.</span></p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📊</div>
+      <h3><span class="ar">تتبع التقدم</span><span class="en">Progress Tracking</span></h3>
+      <p><span class="ar">لوحة تحكم شاملة تُظهر مسارك ومعدلات إنجازك وتقدّمك الأسبوعي.</span><span class="en">A comprehensive dashboard showing your path, completion rates, and weekly goals.</span></p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🏅</div>
+      <h3><span class="ar">شهادات معتمدة</span><span class="en">Verified Certificates</span></h3>
+      <p><span class="ar">احصل على شهادات إتمام موثّقة يمكن مشاركتها مباشرة على LinkedIn.</span><span class="en">Earn verifiable certificates shareable directly to LinkedIn and employers.</span></p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">👥</div>
+      <h3><span class="ar">مجتمع تعليمي</span><span class="en">Learning Community</span></h3>
+      <p><span class="ar">تفاعل مع زملاء الدراسة والمعلمين من خلال المنتديات والجلسات المباشرة.</span><span class="en">Connect with peers and instructors through forums and live Q&A sessions.</span></p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📱</div>
+      <h3><span class="ar">تعلّم في أي مكان</span><span class="en">Learn Anywhere</span></h3>
+      <p><span class="ar">متاح على جميع الأجهزة مع وضع عدم الاتصال لتحميل الدروس والتعلم بلا إنترنت.</span><span class="en">Available on all devices with offline mode to download lessons and learn without internet.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div>
+    <div class="section-label reveal"><span class="ar">خطوات بسيطة</span><span class="en">Simple Steps</span></div>
+    <h2 class="reveal">
+      <span class="ar">كيف يعمل<br><em>Learnly؟</em></span>
+      <span class="en">How Does<br><em>Learnly Work?</em></span>
+    </h2>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-n">01</div>
+        <div class="step-body">
+          <h4><span class="ar">أنشئ حسابك</span><span class="en">Create Your Account</span></h4>
+          <p><span class="ar">سجّل مجاناً في ثوانٍ، ثم أخبرنا عن اهتماماتك وأهدافك التعليمية.</span><span class="en">Sign up for free in seconds and tell us about your interests and learning goals.</span></p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">02</div>
+        <div class="step-body">
+          <h4><span class="ar">اختر دورتك</span><span class="en">Choose Your Course</span></h4>
+          <p><span class="ar">تصفّح مكتبة من أكثر من 240 دورة في مختلف المجالات واختر ما يناسبك.</span><span class="en">Browse 240+ courses across various fields and pick what suits your pace.</span></p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">03</div>
+        <div class="step-body">
+          <h4><span class="ar">ابدأ التعلم</span><span class="en">Start Learning</span></h4>
+          <p><span class="ar">شاهد الدروس، أجب على التقييمات، وتفاعل مع المجتمع في أي وقت.</span><span class="en">Watch lessons, take quizzes, and engage with the community anytime.</span></p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">04</div>
+        <div class="step-body">
+          <h4><span class="ar">احصل على شهادتك</span><span class="en">Earn Your Certificate</span></h4>
+          <p><span class="ar">أتمم الدورة واحصل على شهادتك الموثّقة التي يمكنك مشاركتها مع أصحاب العمل.</span><span class="en">Complete the course and earn a verified certificate to share with employers.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="how-visual reveal">
+    <div class="how-visual-header">
+      <h4><span class="ar">الدرس الحالي</span><span class="en">Current Lesson</span></h4>
+      <div class="how-tabs">
+        <div class="how-tab active"></div>
+        <div class="how-tab"></div>
+        <div class="how-tab"></div>
+      </div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-block-top">
+        <h5><span class="ar">مبادئ التصميم الجرافيكي</span><span class="en">Graphic Design Principles</span></h5>
+        <span class="lesson-badge done"><span class="ar">مكتمل</span><span class="en">Done</span></span>
+      </div>
+      <div class="lesson-video">▶</div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-block-top">
+        <h5><span class="ar">اختبار سريع</span><span class="en">Quick Quiz</span></h5>
+        <span class="lesson-badge"><span class="ar">جديد</span><span class="en">New</span></span>
+      </div>
+      <p style="font-size:.78rem;color:var(--ink2);margin-bottom:.5rem"><span class="ar">ما هو مبدأ التباين في التصميم؟</span><span class="en">What is the principle of contrast in design?</span></p>
+      <div class="quiz-row">
+        <div class="quiz-opt sel"><span class="ar">التمييز</span><span class="en">Differentiation</span></div>
+        <div class="quiz-opt"><span class="ar">التكرار</span><span class="en">Repetition</span></div>
+        <div class="quiz-opt"><span class="ar">الترتيب</span><span class="en">Alignment</span></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:1rem">
+      <a href="#" class="btn-primary" style="font-size:.82rem;padding:.6rem 1.6rem;display:inline-flex">
+        <span class="ar">متابعة التعلم →</span>
+        <span class="en">Continue Learning →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="reveal">
+  <div class="section-label"><span class="ar">خطط الاشتراك</span><span class="en">Pricing Plans</span></div>
+  <h2><span class="ar">ابدأ <em>مجاناً،</em> طوّر حسب احتياجك</span><span class="en">Start <em>Free,</em> Scale as You Grow</span></h2>
+  <p class="sub" style="margin-top:.6rem">
+    <span class="ar">جميع الخطط تشمل 7 أيام تجريبية مجانية</span>
+    <span class="en">All plans include a 7-day free trial</span>
+  </p>
+  <div class="pricing-grid">
+    <div class="price-card">
+      <div class="price-name"><span class="ar">المجانية</span><span class="en">Free</span></div>
+      <div class="price-num"><sup>$</sup>0<span class="price-period"> / <span class="ar">دائماً</span><span class="en">forever</span></span></div>
+      <ul class="price-list">
+        <li><span class="ar">10 دورات مجانية</span><span class="en">10 free courses</span></li>
+        <li><span class="ar">اختبارات محدودة</span><span class="en">Limited quizzes</span></li>
+        <li><span class="ar">الوصول للمجتمع</span><span class="en">Community access</span></li>
+        <li style="opacity:.4"><span class="ar">بدون شهادات</span><span class="en">No certificates</span></li>
+      </ul>
+      <a href="#" class="btn-plan"><span class="ar">ابدأ مجاناً</span><span class="en">Get Started</span></a>
+    </div>
+    <div class="price-card highlight">
+      <div class="price-badge-top"><span class="ar">الأكثر شيوعاً ⭐</span><span class="en">Most Popular ⭐</span></div>
+      <div class="price-name"><span class="ar">الاحترافية</span><span class="en">Pro</span></div>
+      <div class="price-num"><sup>$</sup>19<span class="price-period"> / <span class="ar">شهر</span><span class="en">month</span></span></div>
+      <ul class="price-list">
+        <li><span class="ar">وصول كامل لجميع الدورات</span><span class="en">Unlimited course access</span></li>
+        <li><span class="ar">شهادات معتمدة</span><span class="en">Verified certificates</span></li>
+        <li><span class="ar">تقييمات بالذكاء الاصطناعي</span><span class="en">AI-powered quizzes</span></li>
+        <li><span class="ar">جلسات مباشرة شهرية</span><span class="en">Monthly live sessions</span></li>
+      </ul>
+      <a href="#" class="btn-plan solid"><span class="ar">اشترك الآن</span><span class="en">Subscribe Now</span></a>
+    </div>
+    <div class="price-card">
+      <div class="price-name"><span class="ar">المؤسسات</span><span class="en">Enterprise</span></div>
+      <div class="price-num" style="font-size:1.8rem;margin:1.5rem 0"><span class="ar">تواصل معنا</span><span class="en">Contact Us</span></div>
+      <ul class="price-list">
+        <li><span class="ar">فريق بلا حدود</span><span class="en">Unlimited team seats</span></li>
+        <li><span class="ar">لوحة تحكم إدارية</span><span class="en">Admin dashboard</span></li>
+        <li><span class="ar">محتوى مخصص</span><span class="en">Custom content</span></li>
+        <li><span class="ar">دعم على مدار الساعة</span><span class="en">24/7 dedicated support</span></li>
+      </ul>
+      <a href="#" class="btn-plan"><span class="ar">تواصل معنا</span><span class="en">Contact Sales</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="testi-inner">
+    <div class="section-label reveal"><span class="ar">آراء الطلاب</span><span class="en">Student Reviews</span></div>
+    <h2 class="reveal"><span class="ar">يحبّون <em>Learnly</em></span><span class="en">They Love <em>Learnly</em></span></h2>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text"><span class="ar">"غيّرت طريقة تعلّمي تماماً. الدروس واضحة، والتقييمات الذكية ساعدتني أركّز على نقاط ضعفي بدقة."</span><span class="en">"This platform completely changed how I learn. Clear lessons and AI quizzes helped me focus on my weak points precisely."</span></p>
+        <div class="testi-author">
+          <div class="testi-avatar">أ</div>
+          <div><div class="testi-name"><span class="ar">أحمد الشمري</span><span class="en">Ahmed Al-Shamri</span></div><div class="testi-role"><span class="ar">مطور ويب</span><span class="en">Web Developer</span></div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal" style="transition-delay:.1s">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text"><span class="ar">"أتممت 3 دورات وحصلت على شهاداتها خلال شهرين. المحتوى احترافي ومتجدد دائماً."</span><span class="en">"I completed 3 courses and got certified in two months. The content is professional and always up to date."</span></p>
+        <div class="testi-author">
+          <div class="testi-avatar">س</div>
+          <div><div class="testi-name"><span class="ar">سارة المنصوري</span><span class="en">Sara Al-Mansouri</span></div><div class="testi-role"><span class="ar">مصممة جرافيك</span><span class="en">Graphic Designer</span></div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal" style="transition-delay:.2s">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text"><span class="ar">"المجتمع التعليمي رائع، والجلسات المباشرة مع الخبراء تستحق الاشتراك وحدها!"</span><span class="en">"The learning community is amazing, and the live expert sessions alone are worth the subscription!"</span></p>
+        <div class="testi-author">
+          <div class="testi-avatar">م</div>
+          <div><div class="testi-name"><span class="ar">محمد العتيبي</span><span class="en">Mohamed Al-Otaibi</span></div><div class="testi-role"><span class="ar">محلل بيانات</span><span class="en">Data Analyst</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-box reveal">
+    <h2>
+      <span class="ar">جاهز للبدء؟<br><em>انضم اليوم.</em></span>
+      <span class="en">Ready to Start?<br><em>Join Today.</em></span>
+    </h2>
+    <p>
+      <span class="ar">أكثر من 12,000 طالب بدأوا رحلتهم التعليمية مع Learnly — انضم إليهم مجاناً.</span>
+      <span class="en">Over 12,000 students started their learning journey with Learnly — join them for free.</span>
+    </p>
+    <div class="hero-actions">
+      <a href="#" class="btn-primary">
+        <span class="ar">ابدأ مجاناً ←</span>
+        <span class="en">Get Started Free →</span>
+      </a>
+      <a href="#" class="btn-secondary">
+        <span class="ar">تصفّح الدورات</span>
+        <span class="en">Browse Courses</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#" class="logo"><span class="logo-dot"></span>Learnly</a>
+  <div class="footer-links">
+    <a href="#"><span class="ar">الدورات</span><span class="en">Courses</span></a>
+    <a href="#"><span class="ar">عن المنصة</span><span class="en">About</span></a>
+    <a href="#"><span class="ar">المدونة</span><span class="en">Blog</span></a>
+    <a href="#"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+  </div>
+  <p>© 2025 Learnly</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
